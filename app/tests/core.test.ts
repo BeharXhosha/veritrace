@@ -155,4 +155,8 @@ test("regulator audit: complete passport passes, gaps and integrity failures are
   assert.equal(broken[0].ok, false);
   const lmt = auditPassport({ ...p, battery: { ...p.battery, category: "LMT" }, recycledContent: { cobaltPct: 0, lithiumPct: 0, nickelPct: 0, leadPct: 0 } } as BatteryPassport, good);
   assert.ok(lmt.every((c) => c.ok));
+  const fresh = { ...p, stateOfHealth: null, events: [{ type: "ISSUED" }] } as unknown as BatteryPassport;
+  assert.ok(auditPassport(fresh, good).every((c) => c.ok), "a new battery needs no SoH test yet");
+  const usedNoTest = { ...fresh, events: [{ type: "ISSUED" }, { type: "INSTALLED" }] } as unknown as BatteryPassport;
+  assert.equal(auditPassport(usedNoTest, good).at(-1)!.ok, false);
 });

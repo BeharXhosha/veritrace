@@ -16,6 +16,7 @@ export function auditPassport(p: BatteryPassport, v: Verification): Check[] {
   const rc = p.recycledContent;
   const short2031 = (Object.keys(RECYCLED_2031) as (keyof typeof RECYCLED_2031)[]).filter((k) => (rc[k] ?? 0) < RECYCLED_2031[k]);
   const needsRecycled = b.category !== "LMT";
+  const inService = (p.events ?? []).some((e) => e.type !== "ISSUED");
   return [
     { label: "Anchored on-chain", ok: v.ok, note: v.ok ? `${v.versions.length} versions match` : v.problems[0] },
     { label: "Signed records", ok: sigOk, note: sigOk ? `${v.events.length} events, keys registered` : "a signature or link fails" },
@@ -27,7 +28,11 @@ export function auditPassport(p: BatteryPassport, v: Verification): Check[] {
       ok: !needsRecycled || short2031.length === 0,
       note: !needsRecycled ? "not required for LMT" : short2031.length ? `below for ${short2031.map((k) => k.replace("Pct", "")).join(", ")}` : "meets",
     },
-    { label: "State of Health recorded (Annex VII parameters)", ok: p.stateOfHealth != null || p.status === "recycled", note: p.stateOfHealth ? `${p.stateOfHealth.pct} % by ${p.stateOfHealth.by}` : undefined },
+    {
+      label: "State of Health recorded (Annex VII parameters)",
+      ok: p.stateOfHealth != null || p.status === "recycled" || !inService,
+      note: p.stateOfHealth ? `${p.stateOfHealth.pct} % by ${p.stateOfHealth.by}` : !inService ? "new battery, not yet in service" : "in service without a test",
+    },
   ];
 }
 
