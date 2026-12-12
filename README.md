@@ -4,7 +4,7 @@
 
 **Team Origin Labs:** Behar Xhosha (Web3 lead and product manager) · Ledion Neziri (software developer) · beharxhosha48@gmail.com
 
-[![CI](https://github.com/BeharXhosha/voltpass/actions/workflows/ci.yml/badge.svg)](https://github.com/BeharXhosha/voltpass/actions/workflows/ci.yml) · Code: https://github.com/BeharXhosha/voltpass
+[![CI](https://github.com/BeharXhosha/veritrace/actions/workflows/ci.yml/badge.svg)](https://github.com/BeharXhosha/veritrace/actions/workflows/ci.yml) · Code: https://github.com/BeharXhosha/veritrace
 
 From **18 February 2027** every EV battery, e-bike/e-scooter battery and industrial battery over 2 kWh placed on the
 EU market needs a digital **battery passport** (Regulation (EU) 2023/1542, Art. 77). Its most valuable field, the
@@ -89,7 +89,7 @@ All battery and organisation data is **fictional demo data**.
 Requires Docker Desktop (on Windows use Git Bash). Nothing else.
 
 ```bash
-git clone https://github.com/BeharXhosha/voltpass.git veritrace && cd veritrace
+git clone https://github.com/BeharXhosha/veritrace.git && cd veritrace
 docker compose up -d --build
 ```
 
