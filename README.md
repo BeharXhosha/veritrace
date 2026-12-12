@@ -4,6 +4,8 @@
 
 **Demo video (2 min):** https://www.youtube.com/watch?v=GTgHWBhyXS4
 
+**PoC report (PDF, 4 pages):** [docs/Veritrace_PoC_Report.pdf](docs/Veritrace_PoC_Report.pdf) · also on [Google Drive](https://drive.google.com/drive/folders/1Un6JUTq6wV_n66V7rQHb7JcKvjC6ANAs?usp=sharing)
+
 **Team Origin Labs:** Behar Xhosha (Web3 lead and product manager) · Ledion Neziri (software developer) · beharxhosha48@gmail.com
 
 [![CI](https://github.com/BeharXhosha/veritrace/actions/workflows/ci.yml/badge.svg)](https://github.com/BeharXhosha/veritrace/actions/workflows/ci.yml) · Code: https://github.com/BeharXhosha/veritrace
