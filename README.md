@@ -2,6 +2,8 @@
 
 **BlockJump Open Innovation Challenges 2026 · Challenge 2 · Digital Product Passports**
 
+**Demo video (2 min):** https://www.youtube.com/watch?v=GTgHWBhyXS4
+
 **Team Origin Labs:** Behar Xhosha (Web3 lead and product manager) · Ledion Neziri (software developer) · beharxhosha48@gmail.com
 
 [![CI](https://github.com/BeharXhosha/veritrace/actions/workflows/ci.yml/badge.svg)](https://github.com/BeharXhosha/veritrace/actions/workflows/ci.yml) · Code: https://github.com/BeharXhosha/veritrace

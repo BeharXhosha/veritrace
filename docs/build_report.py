@@ -27,7 +27,7 @@ TEAM = {
     "Members and roles": "Behar Xhosha (Web3 lead and product manager), Ledion Neziri (software developer)",
     "Contact email": "beharxhosha48@gmail.com",
     "Code repository": "https://github.com/BeharXhosha/veritrace",
-    "Demo video": "[video URL]",
+    "Demo video": "https://www.youtube.com/watch?v=GTgHWBhyXS4",
 }
 
 INK = RGBColor(0x1F, 0x23, 0x2B)
