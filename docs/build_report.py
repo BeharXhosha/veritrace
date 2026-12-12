@@ -26,7 +26,7 @@ TEAM = {
     "Team or applicant": "Origin Labs",
     "Members and roles": "Behar Xhosha (Web3 lead and product manager), Ledion Neziri (software developer)",
     "Contact email": "beharxhosha48@gmail.com",
-    "Code repository": "https://github.com/BeharXhosha/veritrace",
+    "Code repository": "https://github.com/BeharXhosha/voltpass",
     "Demo video": "[video URL]",
 }
 
